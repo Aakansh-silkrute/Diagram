@@ -1,6 +1,9 @@
 ## 2. Flowchart
 
+If the chart looks small here, open [app-integration-flowchart.html](app-integration-flowchart.html) in a browser and scroll normally.
+
 ```mermaid
+%%{init: {"flowchart": {"useMaxWidth": false}}}%%
 flowchart LR
     A[Open Inventory in app] --> B[Scan shelf]
     B --> B1{Valid shelf?}
