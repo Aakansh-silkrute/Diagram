@@ -1,7 +1,7 @@
 ## 2. Flowchart
 
 ```mermaid
-flowchart TD
+flowchart LR
     A[Open Inventory in app] --> B[Scan shelf]
     B --> B1{Valid shelf?}
     B1 -->|No| B
